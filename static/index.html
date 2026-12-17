@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FairLens — AI Audit Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">
+      <span class="brand-mark">F</span>
+      <span>FairLens</span>
+    </a>
+
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#audit">Start an audit</a>
+      <a href="reports.html">Reports</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-copy">
+      <p class="hero-label">RESPONSIBLE AI, MADE VISIBLE</p>
+      <h1>See how your model treats people.</h1>
+      <p class="hero-description">
+        Explore model accuracy, compare group results, and spot questions
+        worth investigating.
+      </p>
+      <a class="primary-button" href="#audit">Start an audit</a>
+    </div>
+
+    <div class="preview-card">
+      <div class="preview-heading">
+        <span>DEMO REPORT</span>
+        <span class="demo-badge">SAMPLE DATA</span>
+      </div>
+
+      <div class="metric-row">
+        <span>Model accuracy</span>
+        <strong>75%</strong>
+      </div>
+      <div class="metric-row">
+        <span>Group selection-rate gap</span>
+        <strong class="metric-warning">33%</strong>
+      </div>
+      <div class="metric-row">
+        <span>Prediction flip rate</span>
+        <strong>8%</strong>
+      </div>
+
+      <p class="preview-note">
+        Example metrics from synthetic data. A gap is a prompt to investigate,
+        not a fairness verdict.
+      </p>
+    </div>
+  </main>
+
+  <section class="audit-section" id="audit">
+    <div class="upload-card">
+      <p class="section-label">START AN AUDIT</p>
+      <h2>Choose a predictions file</h2>
+      <p class="help-text">
+        Select a CSV with <code>group</code>, <code>actual</code>, and
+        <code>predicted</code> columns.
+      </p>
+
+      <label class="file-picker" for="csv-file">Choose CSV file</label>
+      <input
+        id="csv-file"
+        class="file-input"
+        type="file"
+        accept=".csv,text/csv"
+      >
+      <p id="file-status" aria-live="polite">No file selected yet.</p>
+    </div>
+  </section>
+
+  <footer id="about">
+    FairLens · An educational project for exploring responsible AI evaluation.
+  </footer>
+</body>
+</html>

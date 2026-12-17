@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FairLens — Reports</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="reports.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <span class="brand-mark">F</span>
+      <span>FairLens</span>
+    </a>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="index.html#audit">Start an audit</a>
+      <a href="reports.html" aria-current="page">Reports</a>
+      <a href="index.html#about">About</a>
+    </nav>
+  </header>
+
+  <main class="reports-page">
+    <section class="reports-hero">
+      <p class="section-label">FAIRLENS WORKSPACE</p>
+      <h1>Audit reports</h1>
+      <p>Review CSV audits saved to your local FairLens database.</p>
+    </section>
+
+    <section class="reports-panel" aria-labelledby="reports-heading">
+      <div class="reports-panel-header">
+        <div>
+          <p class="section-label">REPORT LIBRARY</p>
+          <h2 id="reports-heading">Recent reports</h2>
+        </div>
+        <a class="primary-button" href="index.html#audit">＋ New audit</a>
+      </div>
+      <p id="reports-status" class="reports-status" aria-live="polite">Loading reports…</p>
+      <div id="reports-list" class="reports-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    FairLens · An educational project for exploring responsible AI evaluation.
+  </footer>
+</body>
+</html>
